@@ -1,3 +1,5 @@
-I found that using Microsoft Visio was much easier to Design the layout than that of Inkscape. However Inkscape was needed to then make the SVG -- you can do this by importing the Visio file into Inkscape, then goign to each component of the panel watt and watt hours and naming them accordingly. 
+I found that using Microsoft Visio was much easier to Design the layout than that of Inkscape. However Inkscape was needed to then make the SVG.
 
-More details to come. 
+You can edit the SVG for your needs in Inkscape as far as layouts are concerned. Be mindful that the text and the boxes are not grouped.
+
+All the elements should be pre-named to match that of the yamls. (aka, it should just work)
